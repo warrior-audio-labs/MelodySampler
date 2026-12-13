@@ -43,9 +43,7 @@ CV, Reverse CV, Root Note CV, Pitch Tracking CV, Polyphony CV, High Quality
 CV, and Time Stretch CV.
 
 **Loading samples:** open the module context menu — **Slot 01–08: Load
-sample…** opens a file picker, **Clear sample** unloads. On macOS, **Paste
-from Finder** loads a file copied in Finder (macOS-only convenience; use Load
-sample on Windows/Linux). On macOS decoding uses AudioToolbox; on
+sample…** opens a file picker, **Clear sample** unloads. On macOS, **Paste file path from clipboard** loads a file path copied in your file manager (Finder on macOS, Explorer on Windows, copied URI/path on Linux where xclip or wl-paste is available). On macOS decoding uses AudioToolbox; on
 Windows/Linux, WAV decoding uses the bundled dr_wav loader.
 
 **Outputs:** **Slot 1–8 Audio** individual outputs, plus **Mix Left** and
