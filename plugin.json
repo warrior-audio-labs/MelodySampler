@@ -1,0 +1,26 @@
+{
+  "slug": "MelodySampler",
+  "name": "Melody Sampler",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/MelodySampler",
+  "manualUrl": "https://github.com/warrior-audio-labs/MelodySampler",
+  "sourceUrl": "https://github.com/warrior-audio-labs/MelodySampler",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "MelodySampler",
+      "name": "Melody Sampler",
+      "description": "8-slot polyphonic melodic sampler with per-slot pitch/gate inputs, modulation CV, time stretch, and stereo mix output.",
+      "tags": [
+        "Sampler",
+        "Polyphonic"
+      ]
+    }
+  ]
+}
