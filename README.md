@@ -1,10 +1,6 @@
 # Melody Sampler
 
-<!-- OWNER DESCRIPTION TEXT GOES HERE: the module owner will type/paste the
-     description of what this module is. The agent replaces this comment block
-     with that verbatim text. Everything below is written by the agent. -->
-
-_Placeholder — module description to be supplied by the owner._
+This is Melody Sampler, a melodic sampler for VCV rack. You load in a melodic or bass sample and play it with a sequencer or module of your choice. I made this because I wanted to explore playing melody samples in VCV rack, but didn't have anything accessible to do this with, so I made this. It was vibe coded with AI, open code specifically. I am not a software developer and I do not claim to be. If you are a user, feel free to enjoy this plugin, and if you are a developer and feel that you can improve it in any meaningful way, then feel free to submit your contributions for review.
 
 An accessible 8-slot polyphonic melodic sampler for VCV Rack, built
 RackAccess-first. Each slot plays samples as pitched instruments: root note
