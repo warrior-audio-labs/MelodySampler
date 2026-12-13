@@ -3,7 +3,9 @@
 #include "ClipboardPath.hpp"
 #include <osdialog.h>
 #include <algorithm>
+#include <array>
 #include <cmath>
+#include <mutex>
 
 struct MelodySampler : Module {
 	static constexpr int NUM_SLOTS = 8;
